@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.output/
+.tanstack/
+artifacts/
+attachments/
+.node_modules.lock
+.env
+.env.*
+!.env.example
+*.log
+/.grok/*
+!/.grok/skills/
+!/.grok/references/

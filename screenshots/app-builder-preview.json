@@ -1,0 +1,38 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Dusk Lander",
+      "hasCanvas": true,
+      "bodyTextLen": 334,
+      "bodyTextHash": "1fcb3bd2690a713f502473a1222bd1a6671df270b973f050d7ce64c6ed266f96",
+      "bodyTextPrefix": "DUSK LANDER Reward shaping Tap the concrete to mark the pad. The",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Dusk Lander",
+      "hasCanvas": true,
+      "bodyTextLen": 275,
+      "bodyTextHash": "09411a65ec0022d6d7227055541f3582a3b19b941d42e594f381fac49c75d786",
+      "bodyTextPrefix": "DUSK LANDER Reward shaping TELEMETRY PPO 0.0 frame 0.00 · step 0",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [
+    "BRAND WARNING: this looks like a game/canvas app but /workspace/public/og.jpg is missing. Games and visually rich apps must ship a custom 1200x630 share card built from the app's own art — the default og.grok.me placeholder card is not acceptable for them. You are not done: open /workspace/.grok/skills/og/SKILL.md and finish the brand-asset pass."
+  ],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}

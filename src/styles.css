@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #100e18;
+  --color-panel: #17141f;
+  --color-line: #3a3548;
+  --color-mist: #e6e1d6;
+  --color-dim: #9b958a;
+  --color-gold: #f0b429;
+  --color-signal: #3ddc84;
+  --color-alarm: #ff4d4d;
+  --font-display: "Chakra Petch", ui-sans-serif, sans-serif;
+  --font-sans: Outfit, ui-sans-serif, sans-serif;
+  --radius: 0.9rem;
+}
+
+@layer base {
+  html,
+  body {
+    height: 100%;
+    margin: 0;
+    background: var(--color-ink);
+    color: var(--color-mist);
+    font-family: var(--font-sans);
+  }
+
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+}
+
+.vignette {
+  background: radial-gradient(ellipse at center, transparent 42%, rgba(8, 6, 14, 0.55) 100%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rise {
+    animation: none !important;
+  }
+}
